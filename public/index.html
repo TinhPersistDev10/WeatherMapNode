@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="weather-container">
+  <!-- Header với thanh tìm kiếm -->
+  <header class="header">
+    <h1>Weather App</h1>
+    <div class="search-container">
+      <input type="text" id="cityInput" class="search-input" placeholder="Nhập tên thành phố...">
+      <button id="searchBtn" class="search-button" type="button">Tìm</button>
+    </div>
+  </header>
+
+  <!-- Body với thông tin thời tiết -->
+  <main class="weather-body">
+    <div class="weather-icon">
+      <img id="weatherIcon" src="" alt="Weather Icon" />
+    </div>
+
+    <div class="temperature-display">
+      <span id="temperature" class="temperature"></span>
+      <span class="temperature-unit">°C</span>
+    </div>
+
+    <div class="weather-description">
+      <h3 id="description"></h3>
+      <p id="feelsLike"></p>
+    </div>
+  </main>
+
+  <!-- Footer với thành phố và ngày -->
+  <footer class="weather-footer">
+    <div id="cityName" class="city-name"></div>
+    <div id="currentDate" class="current-date"></div>
+
+    <div class="weather-details">
+      <div class="detail-item">
+        <div class="detail-label">Độ ẩm</div>
+        <div id="humidity" class="detail-value"></div>
+      </div>
+      <div class="detail-item">
+        <div class="detail-label">Gió</div>
+        <div id="wind" class="detail-value"></div>
+      </div>
+      <div class="detail-item">
+        <div class="detail-label">Tầm nhìn</div>
+        <div id="visibility" class="detail-value"></div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
